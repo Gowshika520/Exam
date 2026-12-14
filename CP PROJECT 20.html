@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- Main page structure. CSS and JavaScript are in separate files for easier explanation. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tulu Nadu Heritage | Digital Heritage Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Tulu Nadu Heritage home" style="color:inherit;text-decoration:none">
+    <span class="brand-mark">⌂</span><span><b data-i18n="brandTitle">TULU NADU HERITAGE</b><small data-i18n="brandTagline">Preserve. Protect. Promote.</small></span>
+  </a>
+  <button class="navbtn" id="navToggle" aria-label="Toggle navigat<!DOCTYPE html>
+<html>
+<head>
+<title>Sample Tour | Marzipano</title>
+<meta name="description" content="A sample 360° tour created by the Marzipano Tool." />
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="//www.marzipano.net/demos/common/reset.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes view-control-buttons">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    <a href="javascript:void(0)" class="scene" data-id="oriente-station">
+      <li class="text">Oriente Station</li>
+    </a>
+    <a href="javascript:void(0)" class="scene" data-id="electricity-museum">
+      <li class="text">Electricity Museum</li>
+    </a>
+    <a href="javascript:void(0)" class="scene" data-id="jeronimos">
+      <li class="text">Jerónimos Monastery</li>
+    </a>
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="//www.marzipano.net/demos/common/screenfull.js" ></script>
+<script src="//www.marzipano.net/demos/common/bowser.js" ></script>
+<script src="../../build/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>ion">☰</button>
+  <nav id="nav">
+    <a href="#" data-i18n="navHome">Home</a>
+    <a href="#temples" data-i18n="navTemples">Temples</a>
+    <a href="#framework" data-i18n="navFramework">Tools &amp; Framework</a>
+    <a href="#threeD" data-i18n="nav3D">3D Visualization</a>
+    <a href="#about" data-i18n="navAbout">About Us</a>
+    <div class="lang-picker">
+      <span class="lang-icon" aria-hidden="true">🌐</span>
+      <select id="langSelect" aria-label="Select language">
+        <option value="en">English</option>z
+        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+        <option value="tcy">ತುಳು (Tulu)</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="ml">മലയാളം (Malayalam)</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+      </select>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow" data-i18n="heroEyebrow">A digital heritage initiative · Dakshina Kannada</div>
+    <h1 data-i18n-html="heroTitle">Documenting Our Heritage,<br>Preserving Our Future.</h1>
+    <p data-i18n="heroDesc">Discover the history, architecture, sacred traditions and living culture of Tulu Nadu through an interactive 3D digital heritage archive.</p>
+    <div class="actions">
+      <a class="btn" href="#temples" data-i18n="heroBtnTemples">Explore Temples</a>
+      <a class="btn outline" href="#threeD" data-i18n="heroBtn3D">Explore 360° 3D Heritage</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="temples">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="templesTitle">Featured Temples</h2>
+      <p data-i18n="templesDesc">Explore all 15 temples in our collection with photographs, heritage notes, and interactive 360° 3D architectural visualization.</p>
+    </div>
+    <input class="search" id="search" type="search" placeholder="Search temple or location…" data-i18n-placeholder="searchPlaceholder" aria-label="Search temples">
+  </div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="section threeD-section" id="threeD">
+  <div class="threeD-header">
+    <div>
+      <div class="eyebrow" data-i18n="threeDEyebrow">Interactive 360° Architectural Explorer</div>
+      <h2 data-i18n="threeDTitle">3D Temple Visualization</h2>
+      <p class="threeD-subtitle" data-i18n="threeDDesc">Drag to rotate 360° around any temple, tilt for aerial views, zoom in on architectural details, switch lighting (Daylight, Sunset, Deepotsava Night), and inspect labeled temple structures.</p>
+    </div>
+    <div class="threeD-temple-picker">
+      <label for="threeDTempleSelect" data-i18n="selectTempleLabel">Select Temple:</label>
+      <select id="threeDTempleSelect"></select>
+      <button type="button" class="small-btn primary" id="openDetailsFrom3D" data-i18n="openDetailsFrom3D">Full Temple Details</button>
+    </div>
+  </div>
+
+  <div class="viewer-shell" id="viewerShell">
+    <div class="viewer-toolbar">
+      <div class="toolbar-group">
+        <button type="button" class="v-btn active" id="btnAutoRotate" data-i18n="btnAutoRotate">Auto 360°</button>
+        <button type="button" class="v-btn active" id="btnHotspots" data-i18n="btnHotspots">Labels</button>
+        <button type="button" class="v-btn" id="btnWireframe" data-i18n="btnWireframe">Wireframe</button>
+        <button type="button" class="v-btn" id="btnPhotoCompare" data-i18n="btnPhotoCompare">Temple Photo</button>
+      </div>
+      <div class="toolbar-group">
+        <button type="button" class="v-btn light-btn active" data-light="day" data-i18n="lightDay">Daylight</button>
+        <button type="button" class="v-btn light-btn" data-light="sunset" data-i18n="lightSunset">Golden Hour</button>
+        <button type="button" class="v-btn light-btn" data-light="night" data-i18n="lightNight">Deepotsava</button>
+      </div>
+      <div class="toolbar-group">
+        <button type="button" class="v-btn" id="btnZoomIn" aria-label="Zoom in">+</button>
+        <button type="button" class="v-btn" id="btnZoomOut" aria-label="Zoom out">−</button>
+        <button type="button" class="v-btn" id="btnResetView" data-i18n="btnResetView">Reset 360°</button>
+        <button type="button" class="v-btn" id="btnFullscreen" data-i18n="btnFullscreen">Fullscreen</button>
+      </div>
+    </div>
+
+    <div class="viewer-stage">
+      <canvas id="temple3dCanvas"></canvas>
+      <div class="hotspot-overlay" id="hotspotOverlay"></div>
+
+      <div class="hud-top-left">
+        <span class="hud-badge" id="hudTempleName"></span>
+        <span class="hud-angle"><span data-i18n="orbitAngleLabel">360° Orbit Angle</span>: <strong id="hudAngleValue">33°</strong></span>
+      </div>
+
+      <div class="photo-compare-card" id="photoCompareCard">
+        <div class="photo-compare-head">
+          <span data-i18n="photoPreviewTitle">Reference Photograph</span>
+          <button type="button" id="closePhotoCompare" aria-label="Close">×</button>
+        </div>
+        <img id="photoCompareImg" src="" alt="" />
+      </div>
+
+      <div class="hotspot-info-toast" id="hotspotInfoToast">
+        <strong id="hotspotInfoTitle"></strong>
+        <p id="hotspotInfoDesc"></p>
+      </div>
+    </div>
+
+    <div class="viewer-footer">
+      <div class="angle-scrubber">
+        <label for="angleSlider" data-i18n="orbitAngleLabel">360° Orbit Angle</label>
+        <input type="range" id="angleSlider" min="0" max="359" value="33" />
+        <span class="angle-readout" id="sliderAngleReadout">33°</span>
+      </div>
+      <div class="camera-presets">
+        <button type="button" class="preset-btn" data-preset="front" data-i18n="camFront">Front</button>
+        <button type="button" class="preset-btn" data-preset="right" data-i18n="camRight">Right (90°)</button>
+        <button type="button" class="preset-btn" data-preset="back" data-i18n="camBack">Back (180°)</button>
+        <button type="button" class="preset-btn" data-preset="left" data-i18n="camLeft">Left (270°)</button>
+        <button type="button" class="preset-btn" data-preset="top" data-i18n="camTop">Aerial Top</button>
+        <button type="button" class="preset-btn active" data-preset="iso" data-i18n="camIso">3D Isometric</button>
+      </div>
+      <div class="drag-hint" data-i18n="dragHint">Drag to rotate 360° · Scroll to zoom · Right-drag to pan · Click pins to inspect</div>
+    </div>
+  </div>
+</section>
+
+<section class="section feature-band" id="framework">
+  <div>
+    <div class="eyebrow" data-i18n="frameworkEyebrow">A careful approach to preservation</div>
+    <h2 data-i18n="frameworkTitle">Tools &amp; Framework</h2>
+    <p data-i18n="frameworkP1">Our documentation framework brings together historical research, architectural observation, cultural records and interactive 3D digital media. Each entry distinguishes verified historical evidence from oral traditions and local beliefs.</p>
+    <p data-i18n-html="frameworkP2"><b>Planned workflow:</b> Identify → Document → Analyze → Preserve → Share</p>
+  </div>
+  <div class="feature-box">
+    <div class="cube">◇</div>
+    <h3 data-i18n="threeDTitle">3D Temple Visualization</h3>
+    <p data-i18n="threeDDesc">Drag to rotate 360° around any temple, tilt for aerial views, zoom in on architectural details, switch lighting (Daylight, Sunset, Deepotsava Night), and inspect labeled temple structures.</p>
+    <a class="small-btn" href="#threeD" style="align-self:flex-start;border-color:#b58a4e;color:#f4e8d1" data-i18n="heroBtn3D">Explore 360° 3D Heritage</a>
+  </div>
+</section>
+
+<section class="stats" id="about">
+  <div class="stat"><strong>15</strong><span data-i18n="statTemples">Temples in the collection</span></div>
+  <div class="stat"><strong>07</strong><span data-i18n="statSections">Documentation sections</span></div>
+  <div class="stat"><strong>06</strong><span data-i18n="statLanguages">Supported languages</span></div>
+</section>
+
+<footer>
+  <span data-i18n="footerLeft">© Tulu Nadu Digital Heritage Portal · Interactive 3D &amp; Multilingual Edition</span>
+  <span data-i18n-html="footerRight">Research-led · Community-aware · <a href="#temples">Explore collection</a></span>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <div class="modal-top"><h2 id="modalTitle">Temple Details</h2><button class="close" id="closeModal" aria-label="Close">×</button></div>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+</div>
+
+<script src="i18n.js" defer></script>
+<script src="temple3d.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
